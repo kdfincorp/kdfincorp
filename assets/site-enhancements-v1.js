@@ -31,7 +31,7 @@
       storeAnchor.href = 'https://apps.microsoft.com/detail/9MV3JXTLXRK5';
       storeAnchor.target = '_blank';
       storeAnchor.rel = 'noopener noreferrer';
-      storeAnchor.textContent = 'Get on Microsoft Store ↗';
+      storeAnchor.textContent = 'Get on Microsoft Store';
       ctaRow.appendChild(storeAnchor);
     }
   }
