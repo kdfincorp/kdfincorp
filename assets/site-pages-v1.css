@@ -1,0 +1,86 @@
+/* Extensions for UBS homepage sections, comparison tables, video demo & subpages */
+.hero h1 { font-size: clamp(36px, 4.6vw, 60px); line-height: 1.07; letter-spacing: -2.2px; }
+.audience-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.audience-card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 5px 0 #dce5dc70; }
+.audience-card.ca-card { background: #112e2a; color: #f4fbf5; border-color: #295248; }
+.audience-card.ca-card p, .audience-card.ca-card li { color: #c4d7ca; }
+.audience-card.ca-card .eyebrow { color: var(--mint); margin-bottom: 4px; }
+.audience-card h3 { font-size: 24px; margin: 0; }
+.audience-list { list-style: none; padding: 0; margin: 4px 0 8px; }
+.audience-list li { padding: 7px 0; font-size: 14px; border-bottom: 1px solid #e6ece7; }
+.ca-card .audience-list li { border-bottom-color: #284b42; }
+.audience-list li:before { content: "✓ "; color: var(--teal); font-weight: 700; margin-right: 6px; }
+.ca-card .audience-list li:before { color: var(--mint); }
+.audience-card .btn { align-self: flex-start; margin-top: auto; }
+.ca-card .btn { background: var(--mint); border-color: var(--mint); color: #133126; }
+
+.features-9-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.feature-tile { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 24px; box-shadow: 0 4px 0 #dce5dc60; display: flex; flex-direction: column; gap: 8px; }
+.feature-tile .tag { font-size: 10px; font-weight: 750; letter-spacing: 1.6px; text-transform: uppercase; color: var(--teal); }
+.feature-tile h3 { font-size: 18px; margin: 0; }
+.feature-tile p { font-size: 14px; color: var(--muted); margin: 0; }
+
+.ubs-price-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin: 28px 0; }
+.ubs-connected-card { border-color: #9ec5ba; background: linear-gradient(180deg, #ffffff 0%, #f4faf7 100%); }
+
+.compare-wrap { margin-top: 32px; background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow-x: auto; }
+.compare-table { width: 100%; border-collapse: collapse; min-width: 640px; font-size: 14px; }
+.compare-table th, .compare-table td { padding: 13px 16px; text-align: left; border-bottom: 1px solid var(--line); }
+.compare-table thead th { background: #edf2e9; color: var(--ink); font-size: 13px; letter-spacing: 0.02em; }
+.compare-table tbody tr:last-child td { border-bottom: 0; }
+
+.demo-showcase { background: #edf2e9; }
+.demo-box { display: grid; grid-template-columns: 1.35fr 0.9fr; gap: 28px; align-items: start; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 24px; box-shadow: 0 8px 24px #102e2a0d; }
+.demo-video-frame { background: #0e2320; border-radius: 12px; overflow: hidden; border: 1px solid #234740; }
+.demo-video-frame video { width: 100%; display: block; aspect-ratio: 16 / 9; background: #0b1c19; }
+.demo-tabs { display: flex; flex-direction: column; gap: 10px; }
+.demo-tab { text-align: left; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; background: #f8faf8; color: var(--ink); cursor: pointer; transition: border-color .15s, background .15s; }
+.demo-tab strong { display: block; font-size: 14px; margin-bottom: 3px; }
+.demo-tab span { display: block; font-size: 12px; color: var(--muted); }
+.demo-tab[aria-selected="true"] { border-color: var(--teal); background: #eaf5f1; box-shadow: inset 3px 0 0 var(--teal); }
+
+.featured-shot { margin-bottom: 26px; background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: 0 8px 24px #112e2a0c; }
+.featured-shot-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 24px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.featured-shot-head h3 { margin: 0; font-size: 19px; }
+.featured-shot-head span { font-size: 12px; color: var(--muted); }
+.featured-shot img { width: 100%; height: auto; display: block; }
+
+.trust-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.trust-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 26px; }
+.trust-card h3 { font-size: 18px; margin-bottom: 10px; }
+.trust-card p { font-size: 14px; color: var(--muted); margin-bottom: 12px; }
+.trust-card a { font-size: 13px; font-weight: 700; color: var(--teal); }
+
+.footer-columns { display: grid; grid-template-columns: 1.5fr repeat(4, minmax(0, 1fr)); gap: 28px; padding-bottom: 32px; }
+.footer-col h4 { margin: 0 0 12px; font-size: 12px; text-transform: uppercase; letter-spacing: 1.4px; color: var(--teal); }
+.footer-col a { display: block; font-size: 13px; color: var(--muted); text-decoration: none; padding: 4px 0; }
+.footer-col a:hover { color: var(--ink); text-decoration: underline; }
+
+.sub-hero { background: #112e2a; color: #f6fcf7; padding: 48px 0 42px; }
+.sub-hero .eyebrow { color: var(--mint); margin-bottom: 12px; }
+.sub-hero h1 { font-size: clamp(30px, 4.4vw, 50px); line-height: 1.1; letter-spacing: -1.6px; margin: 0 0 14px; }
+.sub-hero p { max-width: 720px; color: #c4d7ca; font-size: 16px; margin: 0; }
+
+.page-shell { width: min(1120px, calc(100% - 48px)); margin: 36px auto 72px; }
+.content-card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 30px; margin-bottom: 24px; box-shadow: 0 4px 0 #e5ece680; }
+.content-card h2 { font-size: 24px; letter-spacing: -0.6px; margin-top: 0; margin-bottom: 14px; }
+.content-card h3 { font-size: 18px; margin: 20px 0 8px; }
+.content-card p, .content-card li { color: var(--ink); font-size: 15px; line-height: 1.7; }
+.content-card .muted { color: var(--muted); }
+
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 14px; }
+.field-group { display: flex; flex-direction: column; gap: 6px; }
+.field-group.full { grid-column: 1 / -1; }
+.field-group label { font-size: 13px; font-weight: 650; }
+.field-group input, .field-group select, .field-group textarea {
+  font: inherit; padding: 11px 12px; border: 1px solid #bfd0c6; border-radius: 8px; background: #fbfdfb; color: var(--ink);
+}
+.sys-reqs { font-size: 12px; color: #c7ddd0; line-height: 1.65; margin: 12px 0 16px; padding-left: 16px; }
+.sys-reqs li { margin: 4px 0; }
+
+@media (max-width: 960px) {
+  .audience-grid, .features-9-grid, .ubs-price-grid-3, .demo-box, .trust-grid, .footer-columns, .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .page-shell { width: calc(100% - 32px); }
+}
