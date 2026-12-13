@@ -102,8 +102,8 @@
       }
     </script>
     <link rel="icon" href="assets/kd-mark-modern-v1.webp" />
-    <link rel="stylesheet" href="assets/ubs-pro-v1.css?v=20261213f" />
-    <link rel="stylesheet" href="assets/helpdesk-346.css?v=20261213f" />
+    <link rel="stylesheet" href="assets/ubs-pro-v1.css?v=20261213g" />
+    <link rel="stylesheet" href="assets/helpdesk-346.css?v=20261213g" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -166,10 +166,10 @@
               </a>
               <a class="btn btn-ghost-light" href="#demo" data-ui-action="watch-demo">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="12" r="9" />
-                  <path d="m10 8 6 4-6 4Z" />
+                  <rect x="3" y="4" width="18" height="14" rx="2" />
+                  <path d="M8 20h8M12 18v2" />
                 </svg>
-                <span>Watch Product Demo</span>
+                <span>Preview Screens</span>
               </a>
             </div>
 
@@ -189,6 +189,15 @@
                 <span>Chat on WhatsApp</span>
               </a>
             </div>
+            <details class="trial-limits">
+              <summary>Trial limitations &amp; included features</summary>
+              <div class="trial-limits-body">
+                <strong>15-day trial (1 Windows PC, 1 company):</strong> Includes billing, ledgers, purchases, bank reconciliation, stock valuation, report viewing, encrypted backups and Pengu AI.
+                <ul>
+                  <li><strong>Requires a paid plan:</strong> PDF export &amp; bill printing, WhatsApp sharing, creating multiple companies, multi-currency accounting, Excel/CSV bulk import, and customer payment reminders.</li>
+                </ul>
+              </div>
+            </details>
           </div>
 
           <div class="hero-visual" aria-label="UBS Windows desktop dashboard preview">
@@ -377,42 +386,49 @@
         </div>
       </section>
 
-      <!-- Interactive Video Walkthroughs -->
+      <!-- Interactive Screenshot Workflow Previewer -->
       <section class="section" id="demo">
         <div class="wrap">
           <div class="section-heading">
-            <span class="eyebrow">INTERACTIVE PRODUCT WALKTHROUGH</span>
-            <h2>See how daily workflows feel before installing.</h2>
+            <span class="eyebrow">INTERACTIVE SCREENSHOT PREVIEWER</span>
+            <h2>See how daily workflows look before installing.</h2>
             <p>
-              Select any workflow tab below and press play to view real recordings captured inside UBS Desktop using sample demonstration books.
+              Select any workflow tab below to inspect full-resolution UBS Desktop screenshots using sample demonstration books.
             </p>
           </div>
           <div class="demo-shell">
             <div>
-              <div class="video-stage">
-                <video
-                  id="ubs-demo-video"
-                  controls
-                  preload="none"
-                  poster="assets/ubs-pc-billing-v312.png"
-                  src="assets/ubs-demo-billing.mp4"
-                >
-                  Your browser does not support embedded video. <a href="assets/ubs-demo-billing.mp4">Download demo clip</a>.
-                </video>
-              </div>
-              <p id="ubs-demo-caption" class="video-caption">
-                Showing: Creating a GST sales invoice in UBS desktop (demonstration data).
+              <a
+                id="ubs-preview-link"
+                class="preview-stage-link"
+                href="assets/ubs-pc-billing-v312.png"
+                target="_blank"
+                rel="noopener"
+                aria-label="Inspect full-size workflow screenshot"
+              >
+                <img
+                  id="ubs-preview-img"
+                  src="assets/ubs-pc-billing-v312.png"
+                  width="1920"
+                  height="1080"
+                  alt="UBS Desktop fast sales invoice workflow with GST split and item rows"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <p id="ubs-preview-caption" class="video-caption">
+                Showing: Fast Sales Invoice entry in UBS Desktop (demonstration data) &middot; Click image to view full size.
               </p>
             </div>
-            <div class="demo-tabs" role="tablist" aria-label="Choose demo workflow clip">
+            <div class="demo-tabs" role="tablist" aria-label="Choose workflow screenshot">
               <button
                 type="button"
                 class="demo-tab"
                 role="tab"
                 aria-selected="true"
-                data-video="assets/ubs-demo-billing.mp4"
-                data-poster="assets/ubs-pc-billing-v312.png"
-                data-caption="Showing: Creating a GST sales invoice in UBS desktop (demonstration data)."
+                data-image="assets/ubs-pc-billing-v312.png"
+                data-alt="UBS Desktop fast sales invoice workflow with GST split and item rows"
+                data-caption="Showing: Fast Sales Invoice entry in UBS Desktop (demonstration data) · Click image to view full size."
               >
                 <strong>01 &middot; Fast Sales Billing</strong>
                 <span>Select party, scan or pick items, apply GST &amp; save invoice</span>
@@ -422,9 +438,9 @@
                 class="demo-tab"
                 role="tab"
                 aria-selected="false"
-                data-video="assets/ubs-demo-bank-reco.mp4"
-                data-poster="assets/ubs-pc-bank-reconciliation.png"
-                data-caption="Showing: Importing bank statements and auto-matching entries in UBS."
+                data-image="assets/ubs-pc-bank-reconciliation.png"
+                data-alt="UBS Bank Reconciliation screen matching bank statements to book entries"
+                data-caption="Showing: CSV bank statement import and auto-match reconciliation in UBS · Click image to view full size."
               >
                 <strong>02 &middot; Bank Reconciliation</strong>
                 <span>Auto-match CSV statements, apply ledger rules &amp; post</span>
@@ -434,9 +450,9 @@
                 class="demo-tab"
                 role="tab"
                 aria-selected="false"
-                data-video="assets/ubs-demo-balance-sheet.mp4"
-                data-poster="assets/ubs-pc-balance-sheet.png"
-                data-caption="Showing: Generating Schedule III Balance Sheet &amp; financial comparisons."
+                data-image="assets/ubs-pc-balance-sheet.png"
+                data-alt="UBS Schedule III Balance Sheet and financial report screen"
+                data-caption="Showing: Generating comparative Schedule III Balance Sheet &amp; financial statements · Click image to view full size."
               >
                 <strong>03 &middot; Balance Sheet &amp; Statements</strong>
                 <span>Review comparative Schedule III reports &amp; export PDF/Excel</span>
@@ -446,9 +462,9 @@
                 class="demo-tab"
                 role="tab"
                 aria-selected="false"
-                data-video="assets/ubs-demo-pengu.mp4"
-                data-poster="assets/ubs-pc-pengu.png"
-                data-caption="Showing: Asking Pengu local offline accounting questions inside UBS."
+                data-image="assets/ubs-pc-pengu.png"
+                data-alt="Pengu offline AI accounting assistant inside UBS Windows Desktop"
+                data-caption="Showing: Asking Pengu local offline accounting questions inside UBS · Click image to view full size."
               >
                 <strong>04 &middot; Pengu Offline Assistant</strong>
                 <span>Local AI bookkeeping guidance running right inside your workspace</span>
@@ -462,21 +478,21 @@
       <section class="section section-alt" id="interfaces">
         <div class="wrap">
           <div class="section-heading">
-            <span class="eyebrow">PRODUCT INTERFACE GALLERY</span>
-            <h2>Inspect real screens across billing, stock, banking &amp; GST.</h2>
+            <span class="eyebrow">ADDITIONAL INTERFACE SCREENS</span>
+            <h2>Inspect inventory, GST returns, financial books &amp; Android screens.</h2>
             <p>
-              Click any card below to inspect the full-resolution application screen. All figures shown are demonstration datasets.
+              Click any card below to inspect full-resolution application screens. All figures shown are demonstration datasets.
             </p>
           </div>
 
           <div class="screen-grid">
             <figure class="screen-card">
-              <a class="screen-thumb" href="assets/ubs-pc-billing-v312.png" target="_blank" rel="noopener" aria-label="Enlarge Sales Billing screen">
-                <img class="pc-shot" src="assets/ubs-pc-billing-v312.png" alt="UBS Windows Sales Invoice screen" loading="lazy" decoding="async" />
+              <a class="screen-thumb" href="assets/ubs-pc-profit-loss.png" target="_blank" rel="noopener" aria-label="Enlarge Profit and Loss Statement screen">
+                <img class="pc-shot" src="assets/ubs-pc-profit-loss.png" alt="UBS Windows Profit and Loss Statement screen" loading="lazy" decoding="async" />
               </a>
               <figcaption class="screen-body">
-                <h3>PC &middot; Sales &amp; Purchase Billing</h3>
-                <p>Party details, keyboard fast item loop, GST auto-split and instant PDF export.</p>
+                <h3>PC &middot; Profit &amp; Loss Statement</h3>
+                <p>Comparative period revenues, opening/closing stock, expenses and net results.</p>
                 <span class="screen-foot">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
@@ -503,38 +519,6 @@
             </figure>
 
             <figure class="screen-card">
-              <a class="screen-thumb" href="assets/ubs-pc-bank-reconciliation.png" target="_blank" rel="noopener" aria-label="Enlarge Bank Reconciliation screen">
-                <img class="pc-shot" src="assets/ubs-pc-bank-reconciliation.png" alt="UBS Bank Reconciliation and Auto-Categorization" loading="lazy" decoding="async" />
-              </a>
-              <figcaption class="screen-body">
-                <h3>PC &middot; Bank Reconciliation</h3>
-                <p>Import statements, auto-match ledgers and track any reconciliation difference.</p>
-                <span class="screen-foot">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
-                  </svg>
-                  <span>Inspect full screen</span>
-                </span>
-              </figcaption>
-            </figure>
-
-            <figure class="screen-card">
-              <a class="screen-thumb" href="assets/ubs-pc-balance-sheet.png" target="_blank" rel="noopener" aria-label="Enlarge Schedule III Balance Sheet screen">
-                <img class="pc-shot" src="assets/ubs-pc-balance-sheet.png" alt="UBS Schedule III Balance Sheet report" loading="lazy" decoding="async" />
-              </a>
-              <figcaption class="screen-body">
-                <h3>PC &middot; Financial Statements</h3>
-                <p>Schedule III Balance Sheet, P&amp;L, Cash Flow and CMA exportable to PDF or Excel.</p>
-                <span class="screen-foot">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
-                  </svg>
-                  <span>Inspect full screen</span>
-                </span>
-              </figcaption>
-            </figure>
-
-            <figure class="screen-card">
               <a class="screen-thumb" href="assets/ubs-pc-gstr1.png" target="_blank" rel="noopener" aria-label="Enlarge GSTR-1 report screen">
                 <img class="pc-shot" src="assets/ubs-pc-gstr1.png" alt="UBS GSTR-1 GST Return Summary report" loading="lazy" decoding="async" />
               </a>
@@ -551,12 +535,44 @@
             </figure>
 
             <figure class="screen-card">
-              <a class="screen-thumb" href="assets/ubs-mobile-home-v313.png" target="_blank" rel="noopener" aria-label="Enlarge Android Companion screen">
-                <img class="phone-shot" src="assets/ubs-mobile-home-v313.png" alt="UBS Android companion home screen" loading="lazy" decoding="async" />
+              <a class="screen-thumb" href="assets/ubs-pc-reports-v312.png" target="_blank" rel="noopener" aria-label="Enlarge Accounting Reports Overview screen">
+                <img class="pc-shot" src="assets/ubs-pc-reports-v312.png" alt="UBS Day Book and financial ledger reports screen" loading="lazy" decoding="async" />
               </a>
               <figcaption class="screen-body">
-                <h3>Android &middot; Connected Companion</h3>
-                <p>Field overview for cash/bank balances, sales invoices, receipts and stock checks.</p>
+                <h3>PC &middot; Accounting &amp; Ledger Books</h3>
+                <p>Day Book, Ledgers, Trial Balance, Ageing and CMA reports exportable to PDF/Excel.</p>
+                <span class="screen-foot">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                  </svg>
+                  <span>Inspect full screen</span>
+                </span>
+              </figcaption>
+            </figure>
+
+            <figure class="screen-card">
+              <a class="screen-thumb" href="assets/ubs-mobile-home-v313.png" target="_blank" rel="noopener" aria-label="Enlarge Android Companion Overview screen">
+                <img class="phone-shot" src="assets/ubs-mobile-home-v313.png" alt="UBS Android companion home overview screen" loading="lazy" decoding="async" />
+              </a>
+              <figcaption class="screen-body">
+                <h3>Android &middot; Companion Overview</h3>
+                <p>Cash, bank, receivables and payables overview plus Connected entry status tracking.</p>
+                <span class="screen-foot">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                  </svg>
+                  <span>Included in UBS Connected</span>
+                </span>
+              </figcaption>
+            </figure>
+
+            <figure class="screen-card">
+              <a class="screen-thumb" href="assets/ubs-mobile-billing-v313.png" target="_blank" rel="noopener" aria-label="Enlarge Android Sales Entry screen">
+                <img class="phone-shot" src="assets/ubs-mobile-billing-v313.png" alt="UBS Android companion sales entry and draft screen" loading="lazy" decoding="async" />
+              </a>
+              <figcaption class="screen-body">
+                <h3>Android &middot; Sales, Receipts &amp; Stock</h3>
+                <p>Create sales invoices, receipts and payments in INR with auto-draft sync to Windows.</p>
                 <span class="screen-foot">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
@@ -590,10 +606,16 @@
                 <li>1 registered Windows PC</li>
                 <li>Full ledgers, billing, purchases, stock &amp; bank reco</li>
                 <li>Schedule III statements, GST reports &amp; Pengu AI</li>
-                <li>1 GB cloud backup, updates &amp; standard support</li>
+                <li>1 GB cloud backup, updates &amp; standard product support</li>
                 <li>Local password-encrypted <code>.ubsbackup</code> archives</li>
               </ul>
               <a class="btn btn-outline" href="#download" data-ui-action="plan-single-trial">Start 15-Day Free Trial</a>
+              <details class="trial-limits">
+                <summary>View trial limitations</summary>
+                <div class="trial-limits-body">
+                  Single company &amp; 1 Windows PC for 15 days. PDF export/printing, WhatsApp sharing, multiple companies, multi-currency, bulk Excel/CSV import and reminders require an active paid plan.
+                </div>
+              </details>
             </article>
 
             <article class="price-card popular">
@@ -606,7 +628,7 @@
                 <li>2 Windows PCs included (host + staff workstation)</li>
                 <li>Live shared company records over your office LAN</li>
                 <li>Individual staff logins &amp; role-based permissions</li>
-                <li>1 GB cloud backup, updates &amp; priority support</li>
+                <li>1 GB cloud backup, updates &amp; standard product support</li>
                 <li>Additional Windows PCs: &#8377;1,000 / PC / year</li>
               </ul>
               <a
@@ -627,8 +649,8 @@
               <p class="desc">Multi-PC office accounting plus field companion access on Android.</p>
               <ul class="price-list">
                 <li>2 Windows PCs and 1 Android device included</li>
-                <li>Record new sales, receipts &amp; payments in INR on mobile</li>
-                <li>Check stock balances, saved invoices &amp; share PDFs</li>
+                <li>Record new INR sales, receipts &amp; payments (queued to main PC)</li>
+                <li>1 GB cloud backup, updates &amp; standard product support</li>
                 <li>Additional Windows PCs: &#8377;2,000 / PC / year</li>
                 <li>Additional Android devices: &#8377;1,000 / device / year</li>
               </ul>
@@ -727,6 +749,12 @@
                 <li><strong>Ready Immediately:</strong> Install (~185 MB) and verify email to start your 15-day trial.</li>
                 <li><strong>Optional Pengu AI:</strong> Core books work immediately; opening Pengu downloads its ~2.5 GB offline model once.</li>
               </ul>
+              <details class="trial-limits" style="margin:0 0 16px;">
+                <summary>Trial limitations (15 days free)</summary>
+                <div class="trial-limits-body">
+                  Includes single-company billing, ledgers, stock &amp; report viewing on 1 Windows PC. Paid plan required for PDF export/print, WhatsApp sharing, multi-company, multi-currency, bulk import &amp; payment reminders.
+                </div>
+              </details>
               <div class="download-cta-row">
                 <a
                   class="btn btn-mint"
@@ -772,13 +800,13 @@
               </div>
               <h3>UBS for Android</h3>
               <p class="desc">
-                Field and owner companion app for UBS Connected accounts: view balances, check item stock, raise invoices and share PDFs.
+                Companion app for approved UBS Connected accounts: syncs your main-PC catalog and records field entries cleanly on Android.
               </p>
               <span class="release-pill">Version 3.6.7 &middot; 32.6 MB &middot; Android 8.0 or later</span>
               <ul class="spec-list">
-                <li><strong>Mobile Scope:</strong> View receivables/cash balances, create sales invoices, receipts and payments (INR).</li>
-                <li><strong>Host Sync:</strong> Synchronises field drafts cleanly with your designated Windows office PC.</li>
-                <li><strong>Desktop Pairing:</strong> Full GSTR filings, bank reconciliation and final accounts run on Windows.</li>
+                <li><strong>Connected Mode:</strong> Syncs party ledgers &amp; stock items; creates INR sales invoices, receipts &amp; payments queued for main Windows PC confirmation.</li>
+                <li><strong>Synced Local Views:</strong> Cash/bank overview, Debtors/Creditors search, ledger running balances, stock availability, saved invoices &amp; PDF sharing, payment reminders.</li>
+                <li><strong>Windows Only:</strong> Master editing, bulk imports, bank auto-reconciliation, GST filing prep &amp; year closing remain on the main Windows PC.</li>
               </ul>
               <div class="download-cta-row">
                 <a
@@ -1006,7 +1034,7 @@
           <div class="footer-col">
             <h4>Company</h4>
             <a href="about.html">About KD FINCORP</a>
-            <a href="reviews.html">Customer Reviews</a>
+            <a href="reviews.html">Customer Demonstrations &amp; Cases</a>
             <a href="contact.html">Contact &amp; Enquiry</a>
             <a href="https://kd-server-728cca73.kdsoftwares-728cca73.workers.dev/team">Team Sign In</a>
           </div>
@@ -1034,7 +1062,7 @@
       </div>
     </footer>
 
-    <script src="assets/helpdesk-pengu-polished-v1.js?v=20261213f" defer></script>
-    <script src="assets/site-enhancements-v1.js?v=20261213f" defer></script>
+    <script src="assets/helpdesk-pengu-polished-v1.js?v=20261213g" defer></script>
+    <script src="assets/site-enhancements-v1.js?v=20261213g" defer></script>
   </body>
 </html>

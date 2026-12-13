@@ -484,6 +484,57 @@ code {
   flex-shrink: 0;
 }
 
+/* Visible Trial Limitations Disclosure */
+.trial-limits {
+  margin-top: 10px;
+  font-size: 12.5px;
+  border-radius: 9px;
+}
+.trial-limits summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-weight: 650;
+  color: var(--brand);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  list-style: none;
+}
+.trial-limits summary::-webkit-details-marker {
+  display: none;
+}
+.trial-limits-body {
+  margin-top: 8px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  color: var(--ink);
+  font-size: 12.5px;
+  line-height: 1.55;
+  text-align: left;
+}
+.trial-limits-body ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+.trial-limits-body li {
+  margin: 3px 0;
+}
+.hero .trial-limits summary,
+.downloads-section .trial-limits summary,
+.sub-hero .trial-limits summary {
+  color: var(--mint);
+}
+.hero .trial-limits-body,
+.downloads-section .trial-limits-body,
+.sub-hero .trial-limits-body {
+  background: rgba(17, 46, 42, 0.94);
+  border-color: rgba(185, 243, 189, 0.32);
+  color: #e6f5e8;
+}
+
 /* Desktop-Only Window Preview in Hero */
 .hero-visual {
   display: flex;
@@ -746,19 +797,22 @@ code {
   box-shadow: var(--shadow-sm);
 }
 
-.video-stage {
-  background: #0e2320;
+.preview-stage-link {
+  display: block;
+  background: #173a32;
   border-radius: var(--radius-md);
   overflow: hidden;
-  border: 1px solid #234740;
+  border: 1px solid #2b574d;
+  padding: 8px;
 }
 
-.video-stage video {
+.preview-stage-link img {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
-  background: #0b1c19;
-  object-fit: cover;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 7px;
 }
 
 .video-caption {

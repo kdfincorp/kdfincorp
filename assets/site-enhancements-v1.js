@@ -20,47 +20,30 @@
     });
   });
 
-  // 2. Microsoft Store pill link enhancement for Windows Download button
-  const windowsBtn = document.querySelector('[data-download="windows"]');
-  if (windowsBtn && !document.querySelector('[data-download="microsoft-store"]')) {
-    const ctaRow = windowsBtn.closest('.download-cta-row');
-    if (ctaRow) {
-      const storeAnchor = document.createElement('a');
-      storeAnchor.className = 'store-pill-link';
-      storeAnchor.setAttribute('data-download', 'microsoft-store');
-      storeAnchor.href = 'https://apps.microsoft.com/detail/9MV3JXTLXRK5';
-      storeAnchor.target = '_blank';
-      storeAnchor.rel = 'noopener noreferrer';
-      storeAnchor.textContent = 'Get on Microsoft Store';
-      ctaRow.appendChild(storeAnchor);
-    }
-  }
-
-  // 3. Demo Video Tab Switcher (loads clip cleanly when selected to avoid background net::ERR_ABORTED)
-  const videoEl = document.getElementById('ubs-demo-video');
-  const captionEl = document.getElementById('ubs-demo-caption');
-  const tabs = document.querySelectorAll('.demo-tab[data-video]');
-  if (videoEl && tabs.length) {
+  // 2. Interactive Screenshot Workflow Switcher (replaces video showcase)
+  const previewImg = document.getElementById('ubs-preview-img');
+  const previewLink = document.getElementById('ubs-preview-link');
+  const captionEl = document.getElementById('ubs-preview-caption');
+  const tabs = document.querySelectorAll('.demo-tab[data-image]');
+  if (previewImg && tabs.length) {
     tabs.forEach((tab) => {
       tab.addEventListener('click', () => {
         tabs.forEach((item) => item.setAttribute('aria-selected', 'false'));
         tab.setAttribute('aria-selected', 'true');
-        const nextSrc = tab.getAttribute('data-video');
-        const nextPoster = tab.getAttribute('data-poster');
+        const nextSrc = tab.getAttribute('data-image');
+        const nextAlt = tab.getAttribute('data-alt');
         const nextCaption = tab.getAttribute('data-caption');
-        if (nextPoster) videoEl.setAttribute('poster', nextPoster);
-        if (nextSrc && videoEl.getAttribute('src') !== nextSrc) {
-          videoEl.pause();
-          videoEl.setAttribute('src', nextSrc);
-          videoEl.load();
-          videoEl.play().catch(() => {});
+        if (nextSrc) {
+          previewImg.setAttribute('src', nextSrc);
+          if (previewLink) previewLink.setAttribute('href', nextSrc);
         }
+        if (nextAlt) previewImg.setAttribute('alt', nextAlt);
         if (captionEl && nextCaption) captionEl.textContent = nextCaption;
       });
     });
   }
 
-  // 4. Interactive Contact / Enquiry Builder (WhatsApp + Email)
+  // 3. Interactive Contact / Enquiry Builder (WhatsApp + Email)
   const enqForm = document.getElementById('ubs-enquiry-form');
   if (enqForm) {
     const buildText = () => {
@@ -96,7 +79,7 @@
     }
   }
 
-  // 5. Analytics hook (fires when gtag / analytics is added)
+  // 4. Analytics hook (fires when gtag is present)
   document.querySelectorAll('[data-ui-action], [data-download]').forEach((el) => {
     el.addEventListener('click', () => {
       if (typeof window.gtag === 'function') {
