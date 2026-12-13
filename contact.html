@@ -3,12 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Contact &amp; Support | KD FINCORP — Ultimate Business Software</title>
-    <meta
-      name="description"
-      content="Contact KD FINCORP via WhatsApp, phone or email for a UBS demo, licence activation, LAN/Connected onboarding, or bookkeeping and GST enquiries."
-    />
+    <title>Contact & Support | KD FINCORP — Ultimate Business Software</title>
+    <meta name="description" content="Contact KD FINCORP via WhatsApp, phone or email for a UBS demo, licence activation, LAN/Connected onboarding, or bookkeeping and GST enquiries." />
     <link rel="canonical" href="https://kdfincorp.github.io/kdfincorp/contact.html" />
+    <meta name="theme-color" content="#112e2a" />
     <link rel="icon" href="assets/kd-mark-modern-v1.webp" />
     <link rel="stylesheet" href="assets/modern-depth-v1.css" />
     <link rel="stylesheet" href="assets/helpdesk-346.css" />
@@ -16,53 +14,69 @@
     <link rel="stylesheet" href="assets/site-pages-v1.css" />
   </head>
   <body>
+    <a class="skip" href="#main">Skip to content</a>
     <header>
       <div class="wrap nav">
         <a class="brand" href="index.html">
           <img src="assets/kd-mark-modern-v1.webp" width="42" height="44" alt="KD FINCORP" />
           <span>KD FINCORP</span>
         </a>
-        <nav aria-label="Main navigation">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <span>Menu</span>
+        </button>
+        <nav id="main-nav" class="nav-desktop" aria-label="Main navigation">
           <a href="features.html">Features</a>
           <a href="plans.html">Plans</a>
           <a href="about.html">About</a>
-          <a href="user-manual.html">User Manual</a>
           <a href="index.html#download">Downloads</a>
-          <a class="btn" href="contact.html">Contact Us</a>
+          <a href="user-manual.html">User Manual</a>
+          <a class="btn social-link" href="contact.html" aria-current="page" data-ui-action="header-contact">
+            <span class="action-icon">
+              <svg class="ui-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11a8 8 0 0 1-8 8H8l-5 3V11a9 9 0 0 1 18 0Z" />
+                <path d="M8 10h8m-8 4h5" />
+              </svg>
+            </span>
+            <span class="action-label">Book Demo / Contact</span>
+          </a>
         </nav>
       </div>
     </header>
 
     <section class="sub-hero">
       <div class="wrap">
-        <span class="eyebrow">SALES, DEMOS &amp; TECHNICAL SUPPORT</span>
+        <span class="eyebrow">SALES, DEMOS & TECHNICAL SUPPORT</span>
         <h1>Talk directly with KD FINCORP.</h1>
-        <p>Whether you want a live UBS walkthrough, multi-company setup for your CA firm, LAN/Connected activation, or help troubleshooting — reach us directly.</p>
+        <p>Whether you want a live UBS walkthrough, multi-company setup, LAN/Connected activation, or technical troubleshooting — reach our team directly.</p>
+        
       </div>
     </section>
 
-    <main class="page-shell">
+    <main id="main" class="page-shell">
       <div class="trust-grid" style="margin-bottom:24px;">
         <article class="trust-card">
           <h3>WhatsApp Enquiry</h3>
-          <p>Fastest route for demos, plan upgrades, licence activation and screenshots.</p>
+          <p>Fastest route for product demos, plan upgrades, licence activation and screenshots.</p>
           <a href="https://wa.me/918727074564?text=Hello%20KD%20FINCORP%2C%20I%20would%20like%20to%20enquire%20about%20UBS." target="_blank" rel="noopener noreferrer">Open WhatsApp (+91 87270 74564) &rarr;</a>
         </article>
         <article class="trust-card">
           <h3>Call Us Directly</h3>
-          <p>Speak with Danish Pathak / KD FINCORP support during business hours (Mon–Sat).</p>
+          <p>Speak directly with KD FINCORP support during business hours (Monday to Saturday).</p>
           <a href="tel:+918727074564">+91 87270 74564 &rarr;</a>
         </article>
         <article class="trust-card">
-          <h3>Email &amp; Privacy Requests</h3>
-          <p>For quotes, diagnostic reports, activation requests or official correspondence.</p>
+          <h3>Email &amp; Privacy Desk</h3>
+          <p>For quotes, diagnostic reports, device transfers, activation or privacy correspondence.</p>
           <a href="mailto:kdfincorpindia@gmail.com">kdfincorpindia@gmail.com &rarr;</a>
         </article>
       </div>
 
       <article class="content-card">
         <h2>Request a Demo or Plan Enquiry</h2>
-        <p class="muted">Fill in the quick details below and click <strong>Send via WhatsApp</strong> or <strong>Send via Email</strong> — it prepares your formatted message directly without third-party tracking.</p>
+        <p class="muted">Fill in the quick details below and click <strong>Send via WhatsApp</strong> or <strong>Send via Email</strong> &mdash; your pre-filled enquiry opens directly without third-party trackers.</p>
         <form id="ubs-enquiry-form" onsubmit="return false;">
           <div class="form-grid">
             <div class="field-group">
@@ -74,14 +88,14 @@
               <input id="enq-phone" type="tel" placeholder="+91 ..." />
             </div>
             <div class="field-group">
-              <label for="enq-business">Business / CA Firm Name</label>
-              <input id="enq-business" type="text" placeholder="e.g. Sunrise Traders / Sharma &amp; Associates" />
+              <label for="enq-business">Business / Accounting Firm Name</label>
+              <input id="enq-business" type="text" placeholder="e.g. Sunrise Traders / Sharma Associates" />
             </div>
             <div class="field-group">
               <label for="enq-role">I am enquiring as</label>
               <select id="enq-role">
                 <option value="Business Owner / Trader">Business Owner / Retailer / Wholesaler</option>
-                <option value="CA Firm / Tax Consultant / Accountant">CA Firm / Accountant / Tax Consultant</option>
+                <option value="Accounting Firm / Tax Consultant / Bookkeeper">Accounting Firm / Tax Consultant / Bookkeeper</option>
                 <option value="Existing UBS Customer">Existing UBS Customer</option>
               </select>
             </div>
@@ -110,7 +124,7 @@
 
       <article class="content-card">
         <h2>Sending Technical Support Diagnostics</h2>
-        <p>When contacting support about an installation or runtime issue inside UBS, open <strong>Help &rarr; Troubleshooting &rarr; System Health</strong> and choose <strong>Save support report</strong>. Always review files before sharing and never send passwords or encrypted backup keys.</p>
+        <p>When contacting KD FINCORP about an installation or runtime issue inside UBS, open <strong>Help &rarr; Troubleshooting &rarr; System Health</strong> and click <strong>Save support report</strong>. Always review files before sharing and never include passwords or encrypted backup keys.</p>
       </article>
     </main>
 
@@ -123,9 +137,9 @@
           </div>
           <div class="footer-col">
             <h4>Product</h4>
-            <a href="features.html">Features</a>
-            <a href="plans.html">Pricing &amp; Plans</a>
-            <a href="index.html#download">Downloads</a>
+            <a href="features.html">Software Features</a>
+            <a href="plans.html">Plans &amp; Pricing</a>
+            <a href="index.html#download">Downloads (v3.6.14.4)</a>
             <a href="release-notes.html">Release Notes</a>
           </div>
           <div class="footer-col">
@@ -133,10 +147,11 @@
             <a href="about.html">About KD FINCORP</a>
             <a href="reviews.html">Customer Reviews</a>
             <a href="contact.html">Contact &amp; Enquiry</a>
+            <a href="https://kd-server-728cca73.kdsoftwares-728cca73.workers.dev/team">Team Sign In</a>
           </div>
           <div class="footer-col">
             <h4>Support</h4>
-            <a href="help.html">Help &amp; Checksum Tool</a>
+            <a href="help.html">Help &amp; Download Checksum</a>
             <a href="user-manual.html">User Manual</a>
             <a href="https://kd-server-728cca73.kdsoftwares-728cca73.workers.dev/account">Customer Account</a>
           </div>
@@ -144,19 +159,21 @@
             <h4>Legal</h4>
             <a href="privacy-policy.html">Privacy Policy</a>
             <a href="terms.html">Terms &amp; Conditions</a>
-            <a href="refund-policy.html">Refund Policy</a>
+            <a href="refund-policy.html">Refund &amp; Cancellation</a>
           </div>
         </div>
         <div class="footer-bottom">
           <p class="copyright">&copy; 2026 KD FINCORP. All rights reserved.</p>
-          <div class="footer-support">
+          <nav class="footer-support" aria-label="Direct contact links">
+            <a href="https://wa.me/918727074564" target="_blank" rel="noopener noreferrer">WhatsApp</a>
             <a href="tel:+918727074564">+91 87270 74564</a>
             <a href="mailto:kdfincorpindia@gmail.com">kdfincorpindia@gmail.com</a>
-          </div>
+          </nav>
         </div>
       </div>
     </footer>
-    <script src="assets/site-enhancements-v1.js" defer></script>
+
     <script src="assets/helpdesk-pengu-polished-v1.js" defer></script>
+    <script src="assets/site-enhancements-v1.js" defer></script>
   </body>
 </html>

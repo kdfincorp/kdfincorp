@@ -1,39 +1,162 @@
-<!doctype html>
-
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UBS help, installation and download verification | KD FINCORP</title><style>main{max-width:850px;margin:auto;padding:32px 20px}section{margin:32px 0}h1,h2{line-height:1.2;margin:18px 0}p,li{margin:12px 0}code{overflow-wrap:anywhere}input,button,select{font:inherit;padding:10px;max-width:100%;margin:8px 0}#result{padding:16px;border:1px solid currentColor;border-radius:8px}a{text-decoration:underline}</style><link rel="stylesheet" href="assets/helpdesk-346.css"><style id="kd-platform-branding-style">.platform-heading{display:flex;align-items:center;gap:12px;margin-bottom:18px}.platform-heading .label{margin:0}.platform-icon{width:34px;height:34px;flex:0 0 auto;vertical-align:middle}.android-icon{color:#3ddc84}.btn .platform-icon{width:1.15em;height:1.15em;margin-left:.45em}.btn .android-icon{color:inherit}.social-icon{width:1em;height:1em;vertical-align:-.15em;flex:0 0 auto}a.social-link{display:inline-flex;align-items:center;gap:.45em;max-width:100%}.social-label{min-width:0;overflow-wrap:anywhere}</style><link rel="stylesheet" href="assets/modern-depth-v1.css"><link rel="stylesheet" href="assets/action-polish-v1.css"></head><body class="support-page"><main><section id="security-update"><h2>Current UBS update: Windows 3.6.14.4</h2><p>Version 3.6.14.4 adds zero-mouse fast bill entry (Item &rarr; Qty &rarr; Rate &rarr; Enter), barcode resolution, live per-item stock &amp; GST display, duplicate row merging, inline Qty/Rate editing, a searchable Pick Multiple (F2) dialog, and a compact hover info icon while retaining all prior dashboard, navigation, backup and Pengu features.</p><p>Back up your books before updating. Install Windows UBS into its existing folder. On Android, update the installed app without uninstalling it or clearing its data.</p><p>Connect to the internet at least once every seven days for licence verification. If verification becomes overdue, use the protected read-only route to access saved books.</p><p>The website Windows installer does not yet have a Windows publisher certificate. UBS update signatures and the published checksums are separate from Windows publisher verification. Windows may display an unknown-publisher notice. Keep Windows security protections enabled.</p></section>
-<a href="index.html">&larr; KD FINCORP</a>
-<h1>UBS help and support</h1>
-<p>Installation, account activation, backups and download verification for UBS customers.</p><p><strong>New:</strong> Read the <a href="user-manual.html">complete illustrated UBS 3.6.14.4 user manual</a> for company setup, password recovery, daily entries, reports, backups and Pengu.</p>
-<section id="windows-install"><h2>Download UBS</h2>
-<p><a href="https://github.com/kdfincorp/kdfincorp/releases/download/ubs-3.6.14.4/UltimateBookkeeping_Setup_v3.6.14.4.exe">Windows 3.6.14.4 installer (184.9 MB)</a> &middot; <a href="https://github.com/kdfincorp/kdfincorp/releases/download/ubs-3.6.14.4/UBS_Mobile_3.6.7.apk">Current Android APK (version 3.6.7)</a></p>
-<p>Use the Windows application for Single PC or UBS LAN. Android access depends on your approved mobile licence; Connected is available as an annual plan.</p></section>
-<section><h2>Start your trial or activate a plan</h2><p>Eligible new customers can start a 15-day free trial by creating a UBS account and verifying their email. Contact KD FINCORP to activate a paid plan and arrange setup.</p>
-<p>UBS Single PC costs &#8377;5,999 per year for one Windows PC. UBS LAN costs &#8377;8,999 per year for two Windows PCs, including the host. Additional LAN PCs cost &#8377;1,000 per PC per year. Prices exclude applicable taxes. <a href="plans.html">View all plans and device allowances</a>.</p>
-<p>Existing approved licences and trial periods retain their agreed terms. Approved licence changes can be applied through <strong>Settings &gt; Account &amp; licence &gt; Sync licence now</strong>.</p></section>
-<section><h2>Install or update UBS</h2><ol>
-<li>Complete any unfinished entries and save a recovery backup before updating.</li>
-<li>On Windows, run the installer and use your existing UBS installation folder to retain saved books and account information.</li>
-<li>On Android, install the APK over your existing app. Do not uninstall UBS or clear its storage.</li>
-<li>Allow all installation and recovery checks to finish before reopening your books.</li></ol>
-<p>In UBS, use <strong>Help &gt; Check for updates</strong> to check for an available release. Interrupted downloads can resume when supported. Only verified update files are offered for installation.</p></section>
-<section><h2>Backups and recovery</h2><p>Cloud backup is included with annual plans, within the account storage allowance. Keep a separate local recovery copy and store its password securely.</p>
-<p>Allow backup operations to finish before shutting down the computer. A new cloud backup requires the designated PC to be running and connected to the internet. Open Company Data &amp; Backups to view the last verified cloud backup or retry an incomplete upload.</p>
-<p>Restoring a backup replaces the saved books in that installation. Contact support before restoring or moving books if you need help selecting the correct copy.</p></section>
-<section><h2>Verify your download</h2><p>Select the official filename and the file you downloaded. This page calculates the file's SHA-256 checksum in your browser; the file is not uploaded.</p>
-<p>A matching checksum confirms that the file matches our published copy. Obtain both the page and the download through the official KD FINCORP website.</p>
-<label for="release">Official download</label><br><select id="release"><option value="">Loading official downloads&hellip;</option></select><br>
-<label for="download">Downloaded installer or APK</label><br><input id="download" type="file" accept=".exe,.apk"><br>
-<button id="verify" type="button" class="verify-action">Verify file</button><p id="result" role="status" aria-live="polite">Select an official download and choose your file to begin.</p>
-<noscript><p>Enable JavaScript to verify a file in your browser. On Windows, you can also use <code>Get-FileHash -Algorithm SHA256</code> and compare the result with <a href="download-checksums.json">the published checksum list</a>.</p></noscript></section>
-<section><h2>Set up the accounting assistant</h2><p>On Windows, the first use of the AI assistant downloads a model of approximately 2.5 GB directly to your PC. An internet connection is required for this initial download. Progress is displayed in the assistant, and interrupted downloads can be resumed. The model runs locally after setup; an existing model is retained when you update UBS.</p>
-<p>Android provides bundled app guidance and supported local report answers. It does not use the Windows AI model.</p>
-<p>Review all suggested accounting entries and extracted invoice details before saving them. Assistant suggestions do not post transactions automatically.</p></section>
-<section><h2>Scan and review a bill on Windows</h2><p>Open <strong>Scan bill from PDF / image</strong> and choose the source file. Compare the extracted party details, GSTIN, items, quantities, rates, tax and totals with the original document. Correct any errors before confirming your review.</p>
-<p>Select <strong>Save reviewed bill</strong> to save a confirmed entry, or <strong>Open in bill form</strong> to continue editing without posting. Financial-year checks still apply, and entries cannot be saved to a finalised year.</p></section>
-<section><h2>Use UBS with your office team</h2><p>UBS LAN includes two Windows PCs, including the host. Staff use the same company records over the office network, with access controlled by their assigned permissions. The host PC must remain available while staff are working.</p>
-<p>If support has configured the separate host application, <a href="https://github.com/kdfincorp/kdfincorp/releases/download/ubs-3.6.14.4/UBS_LAN_Server_3.6.2.exe">download the current UBS LAN Server</a>. Retain its existing data folder and private settings when updating.</p>
-<p>For access from different locations, <a href="plans.html">enquire about the Connected pilot</a>. Contact support before changing an existing mobile setup so that previously recorded entries can be reviewed.</p></section>
-<section><h2>Contact support</h2><p>Email <a href="mailto:kdfincorpindia@gmail.com">kdfincorpindia@gmail.com</a> or call <a href="tel:+918727074564">+91 87270 74564</a>. Include your app version, device type, the action you were performing and the exact error message.</p>
-<p>For a support report, open <strong>Help &gt; System Health &gt; Save support report</strong>. Review files before sharing them, and do not include passwords or recovery keys.</p></section>
-<p><a href="plans.html">Plans and pricing</a> &middot; <a href="features.html">Features</a> &middot; <a href="release-notes.html">Release notes</a> &middot; <a href="index.html#download">Official downloads</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="refund-policy.html">Refund Policy</a></p>
-</main><script src="verify-download.js" defer></script><script src="assets/helpdesk-pengu-polished-v1.js" defer></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>UBS Help, Installation & Download Checksum Tool | KD FINCORP</title>
+    <meta name="description" content="Installation, account activation, backups, Office LAN setup and browser SHA-256 download verification for UBS customers." />
+    <link rel="canonical" href="https://kdfincorp.github.io/kdfincorp/help.html" />
+    <meta name="theme-color" content="#112e2a" />
+    <link rel="icon" href="assets/kd-mark-modern-v1.webp" />
+    <link rel="stylesheet" href="assets/modern-depth-v1.css" />
+    <link rel="stylesheet" href="assets/helpdesk-346.css" />
+    <link rel="stylesheet" href="assets/action-polish-v1.css" />
+    <link rel="stylesheet" href="assets/site-pages-v1.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="index.html">
+          <img src="assets/kd-mark-modern-v1.webp" width="42" height="44" alt="KD FINCORP" />
+          <span>KD FINCORP</span>
+        </a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <span>Menu</span>
+        </button>
+        <nav id="main-nav" class="nav-desktop" aria-label="Main navigation">
+          <a href="features.html">Features</a>
+          <a href="plans.html">Plans</a>
+          <a href="about.html">About</a>
+          <a href="index.html#download">Downloads</a>
+          <a href="user-manual.html">User Manual</a>
+          <a class="btn social-link" href="contact.html" data-ui-action="header-contact">
+            <span class="action-icon">
+              <svg class="ui-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11a8 8 0 0 1-8 8H8l-5 3V11a9 9 0 0 1 18 0Z" />
+                <path d="M8 10h8m-8 4h5" />
+              </svg>
+            </span>
+            <span class="action-label">Book Demo / Contact</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="sub-hero">
+      <div class="wrap">
+        <span class="eyebrow">SUPPORT & VERIFICATION</span>
+        <h1>UBS help, setup &amp; checksum verification.</h1>
+        <p>Verify your official Windows or Android download locally in your browser, set up Office LAN or backups, and review current release guidance.</p>
+        <div class="actions"><a class="btn" href="user-manual.html">Open Complete User Manual</a><a class="btn outline" href="contact.html">Contact Support</a></div>
+      </div>
+    </section>
+
+    <main id="main" class="page-shell">
+      <article class="content-card" id="windows-install">
+        <span class="pill-badge">Current Release: Windows 3.6.14.4 &middot; Android 3.6.7</span>
+        <h2>Download &amp; Verify Official Files</h2>
+        <p>Download only from KD FINCORP's official release links:
+          <a href="https://github.com/kdfincorp/kdfincorp/releases/download/ubs-3.6.14.4/UltimateBookkeeping_Setup_v3.6.14.4.exe"><strong>Windows 3.6.14.4 Setup EXE (184.9 MB)</strong></a>
+          &middot;
+          <a href="https://github.com/kdfincorp/kdfincorp/releases/download/ubs-3.6.14.4/UBS_Mobile_3.6.7.apk"><strong>Android APK 3.6.7 (32.6 MB)</strong></a>.
+        </p>
+        <p>Select the official filename and choose the file from your PC below. This tool computes SHA-256 locally in your browser; nothing is uploaded.</p>
+        <div class="form-grid">
+          <div class="field-group">
+            <label for="release">Official download</label>
+            <select id="release"><option value="">Loading official downloads&hellip;</option></select>
+          </div>
+          <div class="field-group">
+            <label for="download">Downloaded installer or APK</label>
+            <input id="download" type="file" accept=".exe,.apk" />
+          </div>
+        </div>
+        <div class="actions" style="margin-bottom:0;">
+          <button id="verify" type="button" class="btn">Verify SHA-256 Checksum</button>
+        </div>
+        <p id="result" class="checksum-result" role="status" aria-live="polite">Select an official download and choose your file to begin.</p>
+        <noscript><p>Enable JavaScript to verify in your browser, or run <code>Get-FileHash -Algorithm SHA256</code> and compare against <a href="download-checksums.json">download-checksums.json</a>.</p></noscript>
+      </article>
+
+      <article class="content-card" id="security-update">
+        <h2>Install or Update Without Losing Books</h2>
+        <ol>
+          <li>Finish open vouchers and create a password-encrypted <code>.ubsbackup</code> recovery file before updating.</li>
+          <li>On Windows, run the v3.6.14.4 installer into your existing UBS folder &mdash; company records, settings and activation stay intact. (Note: Windows SmartScreen may show an unknown-publisher prompt until EV code signing is added; verify via SHA-256 above.)</li>
+          <li>On Android, install APK v3.6.7 directly over your existing UBS app without uninstalling or clearing storage.</li>
+          <li>Inside UBS, connect online at least once every 7 calendar days for routine licence verification. Overdue devices fall back safely to read-only access.</li>
+        </ol>
+      </article>
+
+      <article class="content-card">
+        <h2>Start Trial, Activate Plan &amp; Manage Backups</h2>
+        <p>Create an account in <strong>Settings &rarr; Account &amp; licence</strong> and verify your email address to start a 15-day free trial on your first Windows PC. Once KD FINCORP activates an annual Single PC, LAN or Connected plan, click <strong>Sync licence now</strong>.</p>
+        <p>Annual plans include 1 GB of retained cloud backup alongside unlimited encrypted local recovery backups. Allow cloud uploads to complete before shutting down your PC.</p>
+      </article>
+
+      <article class="content-card" id="lan-setup">
+        <h2>Office LAN Server &amp; Connected Team Sync</h2>
+        <p>UBS LAN supports two Windows PCs included (&#8377;1,000/year per additional PC). If support configured the dedicated host tool on your office server, <a href="https://github.com/kdfincorp/kdfincorp/releases/download/ubs-3.6.14.4/UBS_LAN_Server_3.6.2.exe"><strong>download UBS LAN Server (v3.6.2)</strong></a> and retain your existing data folder and private config when updating.</p>
+        <p>Looking for Android companion access? Review <a href="plans.html">UBS Connected plans</a> or message KD FINCORP before switching an active mobile device.</p>
+      </article>
+
+      <article class="content-card">
+        <h2>Pengu AI Setup &amp; OCR Bill Scanning</h2>
+        <p>Accounting, billing and reports run immediately after setup. Opening the optional Pengu assistant for the first time downloads a ~2.5 GB local model (resumable); once downloaded, inference runs locally. When using <strong>Scan bill from PDF / image</strong>, always verify extracted party, GSTIN, quantities, rates and tax totals before saving.</p>
+      </article>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="footer-columns">
+          <div>
+            <a class="brand" href="index.html">KD FINCORP</a>
+            <p class="fine" style="margin-top:10px;">One-stop solutions for you and your business.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Product</h4>
+            <a href="features.html">Software Features</a>
+            <a href="plans.html">Plans &amp; Pricing</a>
+            <a href="index.html#download">Downloads (v3.6.14.4)</a>
+            <a href="release-notes.html">Release Notes</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="about.html">About KD FINCORP</a>
+            <a href="reviews.html">Customer Reviews</a>
+            <a href="contact.html">Contact &amp; Enquiry</a>
+            <a href="https://kd-server-728cca73.kdsoftwares-728cca73.workers.dev/team">Team Sign In</a>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <a href="help.html">Help &amp; Download Checksum</a>
+            <a href="user-manual.html">User Manual</a>
+            <a href="https://kd-server-728cca73.kdsoftwares-728cca73.workers.dev/account">Customer Account</a>
+          </div>
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="refund-policy.html">Refund &amp; Cancellation</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="copyright">&copy; 2026 KD FINCORP. All rights reserved.</p>
+          <nav class="footer-support" aria-label="Direct contact links">
+            <a href="https://wa.me/918727074564" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a href="tel:+918727074564">+91 87270 74564</a>
+            <a href="mailto:kdfincorpindia@gmail.com">kdfincorpindia@gmail.com</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="verify-download.js" defer></script>
+    <script src="assets/helpdesk-pengu-polished-v1.js" defer></script>
+    <script src="assets/site-enhancements-v1.js" defer></script>
+  </body>
+</html>
