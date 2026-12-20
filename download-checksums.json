@@ -2,14 +2,14 @@
   "format": "UBSDownloadChecksums/v1",
   "files": [
     {
-      "filename": "UltimateBookkeeping_Setup_v3.6.14.27.exe",
-      "bytes": 181590900,
-      "sha256": "28cc51c22fc7e8f513cdd7c12b07a53562493e6b178dd6f262d6a81d6429247c"
+      "filename": "UltimateBookkeeping_Setup_v3.6.14.32.exe",
+      "bytes": 181657990,
+      "sha256": "629341cc95eea20dbe798dc3bb65e0c498f216f3ee3a99e0fdc78d53650f9c8f"
     },
     {
       "filename": "UBS_Mobile_3.6.7.apk",
-      "bytes": 42664860,
-      "sha256": "b5e41bcfc1f02e1d9808b996957455efd4e1376f8e59f82830fb790146cbab44"
+      "bytes": 42684975,
+      "sha256": "605ce2eedec6df8f3925e399188f12b9274d695d0cb23688c30abab1bec18a8f"
     },
     {
       "filename": "UBS_LAN_Server_3.6.2.exe",
