@@ -68,7 +68,7 @@
     const mailBtn = document.getElementById('btn-send-email');
     if (waBtn) {
       waBtn.addEventListener('click', () => {
-        window.open(`https://wa.me/918727074564?text=${buildText()}`, '_blank', 'noopener');
+        window.open(`https://wa.me/918727074564?text=${buildText()}`, '_blank', 'noopener,noreferrer');
       });
     }
     if (mailBtn) {
@@ -79,6 +79,11 @@
     }
   }
 
+  // 3b. CSP-safe print button on User Manual
+  document.getElementById('print-manual-btn')?.addEventListener('click', () => {
+    window.print();
+  });
+
   // 4. Analytics hook (fires when gtag is present)
   document.querySelectorAll('[data-ui-action], [data-download]').forEach((el) => {
     el.addEventListener('click', () => {
@@ -88,4 +93,19 @@
       }
     });
   });
+
+  // 5. Touch-friendly toggle for feature-card hover details
+  const featureCards = document.querySelectorAll('.feature-card');
+  if (featureCards.length) {
+    featureCards.forEach((card) => {
+      card.addEventListener('click', (e) => {
+        if (e.target.closest('a, button')) return;
+        if (window.matchMedia('(hover: none)').matches) {
+          const wasOpen = card.classList.contains('is-open');
+          featureCards.forEach((c) => c.classList.remove('is-open'));
+          if (!wasOpen) card.classList.add('is-open');
+        }
+      });
+    });
+  }
 })();
