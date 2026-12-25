@@ -108,4 +108,51 @@
       });
     });
   }
+
+  // 6. Sticky Header Scroll Elevation & Back-to-Top Floating Pill
+  const siteHeader = document.querySelector('.site-header');
+  const backTopBtn = document.createElement('button');
+  backTopBtn.type = 'button';
+  backTopBtn.className = 'ubs-back-top';
+  backTopBtn.setAttribute('aria-label', 'Back to top');
+  backTopBtn.innerHTML = '<span aria-hidden="true">&#8593;</span><span>Top</span>';
+  document.body.appendChild(backTopBtn);
+  backTopBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  const onScroll = () => {
+    const y = window.scrollY || window.pageYOffset || 0;
+    if (siteHeader) siteHeader.classList.toggle('is-scrolled', y > 24);
+    backTopBtn.classList.toggle('is-shown', y > 450);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // 7. Smooth Scroll-Reveal for Cards & Spotlights
+  const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const revealTargets = document.querySelectorAll(
+    '.feature-card, .price-card, .trust-card, .screen-card, .audience-card, .payroll-spotlight'
+  );
+  if (!reducedMotion && 'IntersectionObserver' in window && revealTargets.length) {
+    revealTargets.forEach((el, idx) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top > window.innerHeight * 0.96) {
+        el.classList.add('ubs-reveal');
+        el.style.setProperty('--reveal-delay', `${(idx % 6) * 45}ms`);
+      }
+    });
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+    );
+    document.querySelectorAll('.ubs-reveal').forEach((el) => observer.observe(el));
+  }
 })();
