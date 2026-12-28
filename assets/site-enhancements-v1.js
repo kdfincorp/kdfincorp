@@ -18,6 +18,21 @@
         toggle.setAttribute('aria-expanded', 'false');
       });
     });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+        nav.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.focus();
+      }
+    });
+
+    document.addEventListener('click', (e) => {
+      if (nav.classList.contains('is-open') && !nav.contains(e.target) && !toggle.contains(e.target)) {
+        nav.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
   });
 
   // 2. Interactive Screenshot Workflow Switcher (replaces video showcase)
@@ -64,17 +79,24 @@
       );
     };
 
+    const validateEnquiry = () => {
+      if (typeof enqForm.reportValidity === 'function' && !enqForm.reportValidity()) return false;
+      return true;
+    };
+
     const waBtn = document.getElementById('btn-send-whatsapp');
     const mailBtn = document.getElementById('btn-send-email');
     if (waBtn) {
       waBtn.addEventListener('click', () => {
+        if (!validateEnquiry()) return;
         window.open(`https://wa.me/918727074564?text=${buildText()}`, '_blank', 'noopener,noreferrer');
       });
     }
     if (mailBtn) {
       mailBtn.addEventListener('click', () => {
+        if (!validateEnquiry()) return;
         const topic = encodeURIComponent(document.getElementById('enq-topic')?.value || 'UBS Enquiry');
-        window.location.href = `mailto:kdfincorpindia@gmail.com?subject=${topic}&body=${buildText()}`;
+        window.location.href = `mailto:support@kdfincorp.in?subject=${topic}&body=${buildText()}`;
       });
     }
   }
@@ -128,6 +150,49 @@
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
+
+  // 7. In-page Screenshot Lightbox Modal
+  const shotTriggers = document.querySelectorAll('#ubs-preview-link, .screen-thumb');
+  if (shotTriggers.length) {
+    const box = document.createElement('div');
+    box.className = 'ubs-lightbox';
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-modal', 'true');
+    box.setAttribute('aria-label', 'Screenshot preview');
+    box.innerHTML =
+      '<div class="ubs-lightbox-dialog">' +
+      '<img src="" alt="" />' +
+      '<div class="ubs-lightbox-bar"><span class="ubs-lightbox-title"></span>' +
+      '<button type="button" class="ubs-lightbox-close">Close</button></div></div>';
+    document.body.appendChild(box);
+    const boxImg = box.querySelector('img');
+    const boxTitle = box.querySelector('.ubs-lightbox-title');
+    const boxClose = box.querySelector('.ubs-lightbox-close');
+    const closeBox = () => {
+      box.classList.remove('is-open');
+      boxImg.removeAttribute('src');
+    };
+    boxClose.addEventListener('click', closeBox);
+    box.addEventListener('click', (e) => {
+      if (e.target === box) closeBox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && box.classList.contains('is-open')) closeBox();
+    });
+    shotTriggers.forEach((trigger) => {
+      trigger.addEventListener('click', (e) => {
+        const href = trigger.getAttribute('href');
+        if (!href) return;
+        e.preventDefault();
+        const img = trigger.querySelector('img') || document.getElementById('ubs-preview-img');
+        boxImg.src = href;
+        boxImg.alt = img?.getAttribute('alt') || 'UBS screenshot';
+        boxTitle.textContent = trigger.getAttribute('aria-label') || boxImg.alt;
+        box.classList.add('is-open');
+        boxClose.focus();
+      });
+    });
+  }
 
   // 7. Smooth Scroll-Reveal for Cards & Spotlights
   const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
