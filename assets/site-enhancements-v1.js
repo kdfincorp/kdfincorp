@@ -89,17 +89,61 @@
     if (waBtn) {
       waBtn.addEventListener('click', () => {
         if (!validateEnquiry()) return;
+        sendLeadAlert({
+          source: 'contact-whatsapp',
+          label: 'Contact form WhatsApp',
+          name: document.getElementById('enq-name')?.value || '',
+          phone: document.getElementById('enq-phone')?.value || '',
+          business: document.getElementById('enq-business')?.value || '',
+          role: document.getElementById('enq-role')?.value || '',
+          topic: document.getElementById('enq-topic')?.value || '',
+          notes: document.getElementById('enq-notes')?.value || '',
+        });
         window.open(`https://wa.me/918727074564?text=${buildText()}`, '_blank', 'noopener,noreferrer');
       });
     }
     if (mailBtn) {
       mailBtn.addEventListener('click', () => {
         if (!validateEnquiry()) return;
+        sendLeadAlert({
+          source: 'contact-email',
+          label: 'Contact form Email',
+          name: document.getElementById('enq-name')?.value || '',
+          phone: document.getElementById('enq-phone')?.value || '',
+          business: document.getElementById('enq-business')?.value || '',
+          role: document.getElementById('enq-role')?.value || '',
+          topic: document.getElementById('enq-topic')?.value || '',
+          notes: document.getElementById('enq-notes')?.value || '',
+        });
         const topic = encodeURIComponent(document.getElementById('enq-topic')?.value || 'UBS Enquiry');
         window.location.href = `mailto:support@kdfincorp.in?subject=${topic}&body=${buildText()}`;
       });
     }
   }
+
+  function sendLeadAlert(payload) {
+    try {
+      const data = JSON.stringify({ page: window.location.pathname || '/', ...payload });
+      fetch('https://kd-server-728cca73.kdsoftwares-728cca73.workers.dev/_kd/public/enquiry', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: data,
+        keepalive: true,
+        mode: 'cors',
+      }).catch(() => {});
+    } catch (_) {}
+  }
+
+  document.querySelectorAll('a[href*="wa.me/918727074564"]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const section = link.closest('section[id]')?.id || '';
+      const label = (link.getAttribute('data-ui-action') || link.getAttribute('aria-label') || link.textContent || 'WhatsApp link').replace(/\s+/g, ' ').trim();
+      sendLeadAlert({
+        source: 'whatsapp-link',
+        label: section ? `${label} (#${section})` : label,
+      });
+    });
+  });
 
   // 3b. CSP-safe print button on User Manual
   document.getElementById('print-manual-btn')?.addEventListener('click', () => {
